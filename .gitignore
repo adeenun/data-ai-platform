@@ -1,0 +1,33 @@
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Airflow
+airflow/logs/
+airflow-webserver.pid
+
+# Docker Volumes / Data
+postgres-db-volume/
+minio-volume/
+prometheus-data/
+grafana-data/
+mlruns/
+mlflow-artifacts/
+
+# Mac
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp

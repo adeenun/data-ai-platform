@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data & AI Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass">
+            <div class="sidebar-header">
+                <div class="logo-circle">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <h2>Data & AI</h2>
+            </div>
+            
+            <ul class="nav-list" id="navList">
+                <!-- Navigation items will be injected here by JS -->
+            </ul>
+
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <div class="status-dot"></div>
+                    <span>All Systems Go</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content (Iframe) -->
+        <main class="main-content">
+            <header class="topbar">
+                <h1 id="pageTitle">Overview</h1>
+                <div class="topbar-actions">
+                    <button class="action-btn" id="openNewTabBtn" title="Open in New Tab">
+                        <i class="fas fa-external-link-alt"></i>
+                    </button>
+                    <div class="user-profile">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </header>
+            <div class="iframe-container">
+                <div id="loadingOverlay" class="loading-overlay">
+                    <div class="spinner"></div>
+                </div>
+                <iframe id="contentFrame" src="overview.html" title="Service Content"></iframe>
+            </div>
+        </main>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
